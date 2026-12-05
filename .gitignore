@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+dataset/
+dataset_split/
+submission/
+submission.zip
+best_model.h5
+best_model.keras
+.ipynb_checkpoints/
